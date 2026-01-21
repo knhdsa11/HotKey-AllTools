@@ -9,7 +9,7 @@
 
 ## Usage 
 ``` 
-python calculator.py 
+python main.py 
 ``` 
 
 ## License 
