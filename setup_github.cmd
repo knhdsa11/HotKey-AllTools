@@ -22,7 +22,7 @@ echo - ปลอดภัย ไม่ใช้ eval >> README.md
 echo.>> README.md
 echo ## Usage >> README.md
 echo ``` >> README.md
-echo python calculator.py >> README.md
+echo python main.py >> README.md
 echo ``` >> README.md
 echo.>> README.md
 echo ## License >> README.md
